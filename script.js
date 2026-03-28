@@ -7,7 +7,8 @@ function val(resultat){
 
 function calcule(){
     if(form.fenetre.value == ""){
-        info.innerText = `Veuillez ecrire un chifffre`;
+        info.innerText = `Veuillez ecrire un chifffre`
+        info.style.color = "red";
         allBtns.forEach(btn =>{
             btn.addEventListener('click', function(){
                 info.innerText = ""
